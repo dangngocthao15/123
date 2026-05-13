@@ -1,0 +1,63 @@
+*{
+	margin:0px;
+	padding:0px;
+}
+body {
+    background-color: yellow;
+}
+div.container{
+	margin:20px;
+	background-color:#B8860B;
+	padding:50px;
+	border-radius:25px;
+}
+h1,h2{
+	text-align:center;
+
+ body {
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* Căn giữa theo chiều ngang */
+            justify-content: center; /* Căn giữa theo chiều dọc nếu muốn */
+            min-height: 100vh;
+            margin: 0;
+            background-color: yellow; /* Giữ màu nền vàng như trong ảnh của bạn */
+        }
+table {
+            border-collapse: collapse;
+            background-color: white; /* Làm bảng màu trắng cho dễ nhìn trên nền vàng */
+            width: 800px; /* Độ rộng cố định của bảng */
+        }
+
+#title_table {
+            text-align: center;
+            font-weight: bold;
+            padding: 10px;
+        }td#left_col{
+	vertical-align:top;
+ol{
+	width:100%;
+	background-color:red;
+	list-style-type:none;
+}
+ol li{
+	margin:5px;
+	background-color:green;
+	border-radius:5px;
+	border:1px soid yellow;
+}
+ol li:hover{
+	background-color:pink;
+}
+ol li:hover a{
+	color:purple;
+}
+ol li a{
+	display:block;
+	padding:10px;
+	color:while;
+	text-decoration:none;
+	text-align:center;
+	border-radius:5px;
+	border:1px
+}
